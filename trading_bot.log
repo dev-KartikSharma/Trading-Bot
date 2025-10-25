@@ -1,0 +1,12 @@
+2025-10-25 10:43:05,842 - INFO - Client initialized for Futures Testnet.
+2025-10-25 10:43:07,011 - INFO - Successfully connected to Binance Futures API.
+2025-10-25 10:43:22,295 - INFO - Attempting MARKET BUY order for 1.0 
+2025-10-25 10:43:22,485 - INFO - API Response: {}
+2025-10-25 10:43:35,632 - INFO - Attempting MARKET BUY order for 1.0 BTCUSDT
+2025-10-25 10:43:35,807 - INFO - API Response: {}
+2025-10-25 10:44:13,211 - INFO - Attempting MARKET BUY order for 0.0001 BTCUSDT
+2025-10-25 10:44:13,691 - INFO - API Response: {}
+2025-10-25 10:44:28,413 - INFO - Attempting MARKET BUY order for 0.001 BTCUSDT
+2025-10-25 10:44:28,627 - INFO - API Response: {}
+2025-10-25 10:45:29,900 - INFO - Attempting MARKET BUY order for 0.011 BTCUSDT
+2025-10-25 10:45:30,080 - INFO - API Response: {}
